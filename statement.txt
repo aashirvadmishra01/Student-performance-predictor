@@ -2,7 +2,7 @@ Student Performance Predictor
 
 Project Title : Student Performance Predictor using Machine learning
 
----
+--
 
 PROBLEM
 
