@@ -1,0 +1,49 @@
+Student Performance Predictor
+
+Project Title : Student Performance Predictor using Machine learning
+
+---
+
+PROBLEM
+
+In schools and colleges, teachers find it difficult to know
+in advance which students might score poorly in exams.
+By the time results come out, it is already too late to help them.
+
+There is a need for a simple system that can look at a student's
+basic habits and predict how they will perform in their exams —
+so that students and teachers can take action early.
+
+---
+
+OBJECTIVE
+
+To build a Machine Learning model that takes 3 simple inputs:
+
+  1. Study Hours   → how many hours the student studies per day
+  2. Attendance    → how regularly the student attends class (%)
+  3. Sleep Hours   → how many hours the student sleeps per day
+
+And predicts:
+
+  Output → Marks scored by the student (out of 100)
+
+---
+
+APPROACH
+
+We use Linear Regression, a basic supervised Machine Learning
+algorithm. The model is trained on a small dataset of 9 student
+records. It learns the relationship between study habits and marks,
+and then predicts marks for any new student.
+
+---
+
+EXPECTED OUTCOME
+
+A working Python program where a user can enter study hours,
+attendance, and sleep hours — and instantly get a predicted
+marks score.
+
+This can help students understand how their habits affect
+their performance, and motivate them to study more regularly.
