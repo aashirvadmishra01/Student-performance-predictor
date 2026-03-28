@@ -1,7 +1,5 @@
 # Student Performance Predictor
 
-# \-------------------------------------------
-
 A simple Machine Learning project that predicts a student's marks
 
 based on study habits.
